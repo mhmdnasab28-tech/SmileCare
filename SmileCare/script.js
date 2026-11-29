@@ -1,4 +1,3 @@
-
 function showMoreAbout() {
 
     let info = document.getElementById("more-about");

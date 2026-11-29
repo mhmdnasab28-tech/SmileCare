@@ -1,463 +1,699 @@
-*{
+:root {
+    --primary-color: #0b6e8f;
+    --primary-dark: #074f68;
+    --secondary-color: #1698b8;
+    --light-bg: #f4f9fb;
+    --accent-bg: #e6f4f8;
+    --white: #ffffff;
+    --text-dark: #1f2d3d;
+    --text-muted: #52606d;
+    --border-color: #d6e4ea;
+    --shadow-color: rgba(11, 110, 143, 0.12);
+}
+
+* {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
+
 body {
-    font-family: Arial, sans-serif;
-    line-height: 1.6;
-    background-color: rgb(219, 239, 252);
-    color: #333;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--text-dark);
+    background-color: var(--light-bg);
+    line-height: 1.6em;
+    padding-top: 80px; /* Offset for the fixed header */
+}
+
+h1, h2, h3, h4 {
+    color: var(--primary-dark);
+    line-height: 1.3em;
+}
+
+p {
+    color: var(--text-muted);
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+img {
+    max-width: 100%;
+    display: block;
 }
 
 .header {
-    background-color: #f8f8f8;
-    padding: 20px;
-    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background-color: var(--white);
+    border-bottom: 2px solid var(--border-color);
+    padding: 0 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px var(--shadow-color);
 }
+
+.header h1 {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    flex-shrink: 0;
+}
+
 .nav {
     display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-    margin-top: 10px;
-}
-a {
-    text-decoration: none;
-    color : #007bff;
-    font-weight: bold;
-    
-}
-a:hover {
-    color: #0056b3;
-}
-.Services-Header {
-    padding: 2ch;
-    text-align: center;
-}
-#OurDentalServices {
-    font-size: 2em;
-    margin-bottom: 20px;
-    margin-top: 20px;
-    color: rgb(45, 161, 199);
-    
-}
-#dental-services-description {
-    font-size: 1.2em;
-    color: #0650db;
-    max-width: 450px;
-    margin: 0 auto 20px auto;
-    margin-bottom: 20px;
-    font-weight: bold;
-    font-style: italic;
-
-}
-.Container {
-    display: flex;
-    justify-content: space-around;
-    
-    flex-wrap: wrap;
-    padding: 22px;
-    
-
-}
-.service {
-    background-color:#0650db;
-    color: white;
-    padding: 20px;
-    margin: 10px;
-    border-radius: 8px;
-    width: 300px;
-    text-align: center;
-}
-#img1{
-    width: 220px;
-    height: 170px;
-    flex-shrink: 0;
-    object-fit: cover;
-    border-radius: 12px;
-  
-}
-.choosing{
-   display: flex;
-    justify-content: flex-start;
-    align-items: flex-start;
-    flex-direction: column;
-    margin-top: 20px;
-    color:#0650db;
-    padding: 30px;
-    font-weight: bold;
-    font-style: italic;
-   
-}
-.asking {
-   color: rgb(45, 161, 199);
-    font-size: 1.5em;
-    margin-bottom: 10px;
-   
-}
-.call-to-action {
-    display: flex;
-    justify-content: flex-start;
-    align-items: flex-start;
-    flex-direction: column;
-    margin-top: 10px;
-    color:#0650db;
-    padding: 20px;
-    font-weight: bold;
-    font-style: italic;
-}
-#action {
-    color: rgb(45, 161, 199);
-    font-size: 1.5em;
-    margin-bottom: 10px;
-}
-
-.appointment {
-    display: flex;
-    justify-content: center;
     align-items: center;
-    margin-top: 20px;
-    background-color: #0650db;
-    color: white;
-    border: none;
-    padding: 10px 20px;
-    font-size: 1.1em;
-    border-radius: 5px;
+    gap: 1.2rem;
+}
+
+.nav a:link,
+.nav a:visited {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 0.4rem 0.7rem;
+    border-radius: 6px;
+}
+
+.nav a:hover {
+    color: var(--white);
+    background-color: var(--primary-color);
     cursor: pointer;
 }
 
-.appointment:hover {
-    color: #0056b3;
-}
-.Our-Dentists #dentisttitle {
-     padding: 2ch;
-    text-align: center;
-    color: rgb(45, 161, 199);
-    font-size: 2em;
-    
-    margin-top: 20px;
-    font-weight: bold;
-    font-style: italic;
-}
-#dentist-subtitle {
-    
-    text-align: center;
-    color: #5283de;
-    font-size: 1.5em;
-
-    margin-bottom: 20px;
-    font-weight: bold;
-    font-style: italic;
-}
-#dentist-bio {
-    text-align: center;
-    color: #0650db;
-    font-size: 1.2em;
-    width: 450px;
-    margin: 0 auto 20px auto;
-    margin-bottom: 20px;
-    font-weight: bold;
-    font-style: italic;
-}
-.dentist-profile {
-    display: flex;
-    justify-content: space-around;
-   
-    flex-wrap: wrap;
-    padding: 20px;
-}
-.dentist {
-   
-    background-color: #0650db;
-    color: white;
-    padding: 30px;
-    margin: 10px;
-    border-radius: 8px;
-    width: 300px;
-    text-align: center;
-}
-#img2{
-    width: 140px;
-    height: 150px;
-    flex-shrink: 0;
-    object-fit: cover;
-    border-radius: 12px;
-    margin-top: 20px;
-}
-.dentist-title{
-    position: relative;
-    color: darkblue;
-    background-color: rgb(219, 239, 252);
-    padding: 5px;
-    border-radius: 50px;
-font-weight: bold;
-}
-.Our-Mission{
-     display: flex;
-    justify-content: flex-start;
-    align-items: flex-start;
-    flex-direction: column;
-    margin-top: 10px;
-    color:#0650db;
-    padding: 20px;
-    font-weight: bold;
-    font-style: italic;
-    width: 450px;
-}
-#mission{
-    color: rgb(45, 161, 199);
-    font-size: 1.5em;
-    margin-bottom: 10px;
-}
-.Our-Promise{
-     display: flex;
-    justify-content: flex-start;
-    align-items: flex-start;
-    flex-direction: column;
-    margin-top: 10px;
-    color:#0650db;
-    padding: 20px;
-    font-weight: bold;
-    font-style: italic;
-    width: 450px;
-}
-#promise{
-    color: rgb(45, 161, 199);
-    font-size: 1.5em;
-    margin-bottom: 10px;
-}
-html{
-    scroll-behavior: smooth;
-}
-
-/* HOME SECTION */
-
 .home-section {
-    background-color: rgb(219, 239, 252);
+    background-color: var(--white);
+    padding: 4rem 8% 0 8%;
     text-align: center;
-    padding: 50px 20px;
 }
 
-.home-section h2 {
-    color: #2da1c7;
-    font-size: 32px;
-    margin-bottom: 20px;
+.home-section > h2 {
+    font-size: 2.4rem;
+    margin-bottom: 1rem;
+    color: var(--primary-dark);
 }
 
-.home-section p {
-    max-width: 600px;
-    margin: 0 auto 20px;
+.home-section > p {
+    max-width: 720px;
+    margin: 0 auto 1.5rem auto;
+    font-size: 1.1rem;
 }
 
 .home-image {
     width: 100%;
-    max-width: 520px;
-    border-radius: 12px;
-    margin-bottom: 20px;
+    max-width: 900px;
+    height: 50vh;
+    object-fit: cover;
+    margin: 2rem auto;
+    border-radius: 14px;
+    border: 4px solid var(--accent-bg);
 }
 
-.home-button {
+.home-button:link,
+.home-button:visited {
     display: inline-block;
-    background-color: #0650db;
-    color: white;
-    padding: 12px 20px;
-    border-radius: 8px;
     text-decoration: none;
+    background-color: var(--primary-color);
+    color: var(--white);
+    font-weight: 600;
+    padding: 0.85rem 2rem;
+    border-radius: 30px;
+    margin-bottom: 3.5rem;
 }
 
 .home-button:hover {
-    background-color: #0056b3;
-    color: white;
+    background-color: var(--primary-dark);
+    cursor: pointer;
 }
-
-
-/* ABOUT SECTION */
-
 
 .about-section {
-    background-color: rgb(219, 239, 252);
-    padding: 50px 20px;
+    background-color: var(--accent-bg);
+    margin: 0 -8.7%; /* Breaks out cleanly from .home-section padding */
+    padding: 4.5rem 8%;
+    text-align: left;
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
 }
-
-
 
 .about-section h2 {
     text-align: center;
-    color: #2da1c7;
-    font-size: 32px;
-    margin-bottom: 30px;
+    font-size: 2rem;
+    margin-bottom: 2.5rem;
 }
 
 .about-content {
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 30px;
+    gap: 3rem;
 }
 
 .about-text {
-    max-width: 500px;
+    flex-basis: 55%;
+    flex-grow: 1;
 }
 
 .about-text h3 {
-    color: #0650db;
-    margin-bottom: 10px;
-    margin-top: 15px;
-}
-
-.about-text p {
-    margin-bottom: 15px;
+    font-size: 1.3rem;
+    margin-top: 1.2rem;
+    margin-bottom: 0.6rem;
+    color: var(--primary-color);
 }
 
 .about-text ul {
-    margin-left: 25px;
-    margin-bottom: 20px;
+    margin: 0.8rem 0 1.5rem 1.4rem;
+    color: var(--text-muted);
+}
+
+.about-text li {
+    margin-bottom: 0.4rem;
 }
 
 .about-image {
-    width: 100%;
-    max-width: 380px;
+    width: 42%;
+    height: 360px;
+    object-fit: cover;
     border-radius: 12px;
+    border: 4px solid var(--white);
+    flex-shrink: 0;
 }
 
 .about-button {
-    background-color: #0650db;
-    color: white;
-    padding: 10px 20px;
+    background-color: var(--secondary-color);
+    color: var(--white);
     border: none;
+    padding: 0.7rem 1.5rem;
+    font-size: 0.95rem;
+    font-weight: 600;
     border-radius: 8px;
-    cursor: pointer;
-    margin-bottom: 15px;
+    margin-bottom: 1rem;
 }
 
 .about-button:hover {
-    background-color: #0056b3;
+    background-color: var(--primary-dark);
+    cursor: pointer;
 }
 
-/*rama's part*/
-
-.Book-Appointment, .Contact-Us {
-    max-width: 900px;
-    margin: 40px auto;
-    padding: 30px;
-    color: #333;
+#more-about {
+    background-color: var(--white);
+    padding: 1rem;
+    border-left: 4px solid var(--primary-color);
+    border-radius: 6px;
 }
 
-#appointment-title, #contact-title {
+.Services {
+    padding: 4.5rem 8%;
+    background-color: var(--light-bg);
+}
+
+.Services-Header {
     text-align: center;
-    color: rgb(45, 161, 199);
-    font-size: 2em;
-    margin-bottom: 10px;
+    max-width: 750px;
+    margin: 0 auto 3rem auto;
 }
 
-#appointment-description, #contact-description {
+#OurDentalServices {
+    font-size: 2rem;
+    margin-bottom: 0.8rem;
+}
+
+.Container {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.service {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+    flex-basis: 23%;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.service:hover {
+    border-color: var(--secondary-color);
+}
+
+.service h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
     text-align: center;
-    color: #0650db;
-    font-size: 1.2em;
-    font-weight: bold;
-    font-style: italic;
-    margin-bottom: 30px;
+    color: var(--primary-color);
 }
 
-.appointment-form,
-.contact-form {
-    background-color: #f8f8f8;
-    padding: 25px;
+.service img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.service p {
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+.choosing {
+    background-color: var(--white);
+    border: 1px solid var(--border-color);
+    border-left: 6px solid var(--primary-color);
     border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    padding: 2rem 2.5rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.choosing ul {
+    list-style-position: inside;
+}
+
+.choosing h3.asking {
+    font-size: 1.35rem;
+    margin-bottom: 1rem;
+}
+
+.choosing li {
+    padding: 0.35rem 0;
+    color: var(--text-dark);
+}
+
+.choosing li:nth-child(even) {
+    color: var(--primary-dark);
+}
+
+.Our-Dentists {
+    padding: 4.5rem 8%;
+    background-color: var(--white);
+}
+
+#dentisttitle {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 0.4rem;
+}
+
+#dentist-subtitle {
+    text-align: center;
+    font-size: 1.2rem;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+#dentist-bio {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 3rem auto;
+}
+
+.dentist-profile {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.dentist {
+    background-color: var(--light-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.8rem;
+    flex-basis: 31%;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.dentist h4 {
+    font-size: 1.3rem;
+    margin-bottom: 0.25rem;
+}
+
+.dentist-title {
+    display: inline-block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.dentist img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid var(--primary-color);
+    margin-bottom: 1.2rem;
+}
+
+.Our-Mission,
+.Our-Promise {
+    background-color: var(--accent-bg);
+    border-radius: 10px;
+    padding: 1.8rem 2rem;
+    margin-bottom: 1.5rem;
+    border-left: 5px solid var(--secondary-color);
+}
+
+#mission,
+#promise {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+}
+
+.Book-Appointment {
+    padding: 4.5rem 8%;
+    background-color: var(--light-bg);
+    border-top: 1px solid var(--border-color);
+}
+
+#appointment-title,
+#appointment-description {
+    text-align: center;
+}
+
+#appointment-title {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+#appointment-description {
+    margin-bottom: 2.5rem;
+}
+
+.appointment-form {
+    max-width: 750px;
+    margin: 0 auto;
+    background-color: var(--white);
+    padding: 2.5rem;
+    border-radius: 14px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 6px 18px var(--shadow-color);
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
 }
 
 .form-group {
-    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
 }
 
 .form-group label {
-    display: block;
-    margin-bottom: 6px;
-    font-weight: bold;
-    color: #0650db;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 0.4rem;
+    color: var(--text-dark);
 }
-
 
 .form-group input,
 .form-group select,
 .form-group textarea {
     width: 100%;
-    padding: 10px 12px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    font-size: 1rem;
+    padding: 0.75rem 1rem;
+    font-size: 0.95rem;
+    font-family: inherit;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--light-bg);
+    color: var(--text-dark);
 }
 
-.form-group input:focus,
-.form-group select:focus,
-.form-group textarea:focus {
-    outline: none;
-    border-color: #0650db;
+.form-group input:hover,
+.form-group select:hover,
+.form-group textarea:hover {
+    border-color: var(--secondary-color);
 }
 
-.appointment-form .appointment,
-.contact-btn {
-    width: 100%;
-    padding: 12px;
-    background-color: #0650db;
-    color: white;
-    border: none;
-    border-radius: 6px;
-    font-size: 1.05rem;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
+.appointment-form button.appointment {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: 2px solid var(--primary-color);
+    align-self: flex-start;
 }
 
-.appointment-form .appointment:hover,
-.contact-btn:hover {
-    background-color: #0056b3;
-    color: white;
+.appointment-form button.appointment:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+}
+
+.Contact-Us {
+    padding: 4.5rem 8%;
+    background-color: var(--white);
+    border-top: 1px solid var(--border-color);
+}
+
+#contact-title,
+#contact-description {
+    text-align: center;
+}
+
+#contact-title {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+#contact-description {
+    margin-bottom: 2.5rem;
 }
 
 .contact-container {
     display: flex;
-    gap: 30px;
-    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 2.5rem;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.contact-info,
+.contact-form {
+    flex-basis: 48%;
+    flex-grow: 1;
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
 }
 
 .contact-info {
-    flex: 1;
-    min-width: 260px;
-    background-color: #0650db;
-    color: white;
-    padding: 25px;
-    border-radius: 10px;
+    background-color: var(--accent-bg);
 }
 
-.contact-info h3 {
-    color: rgb(219, 239, 252);
-    margin-bottom: 15px;
-}
-
+.contact-info h3,
 .contact-form h3 {
-    color: rgb(45, 161, 199);
-    margin-bottom: 15px;
+    font-size: 1.35rem;
+    margin-bottom: 1.2rem;
+    color: var(--primary-color);
 }
 
 .contact-info p {
-    margin: 12px 0;
-    line-height: 1.6;
+    margin-bottom: 0.9rem;
+    color: var(--text-dark);
 }
 
-.contact-info a {
-    color: rgb(219, 239, 252);
-    text-decoration: underline;
+.contact-info a:link,
+.contact-info a:visited {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
 }
 
 .contact-info a:hover {
-    color: white;
+    text-decoration: underline;
+    cursor: pointer;
 }
 
 .contact-form {
-    flex: 1.5;
-    min-width: 280px;
+    background-color: var(--light-bg);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-btn {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    padding: 0.8rem 1.8rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    align-self: flex-start;
+    margin-top: 0.5rem;
+}
+
+.contact-btn:hover {
+    background-color: var(--primary-dark);
+    cursor: pointer;
+}
+
+
+@media (max-width: 992px) {
+    body {
+        padding-top: 115px;
+    }
+
+    .header {
+        height: auto;
+        flex-direction: column;
+        padding: 0.9rem 5%;
+        gap: 0.6rem;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.6rem;
+    }
+
+    .about-content {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .about-text,
+    .about-image {
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+    .about-image {
+        height: 320px;
+    }
+
+    .Container {
+        flex-wrap: wrap;
+    }
+
+    .service {
+        flex-basis: 47%;
+    }
+
+    /* 2-column wrap for Dentists */
+    .dentist-profile {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .dentist {
+        flex-basis: 46%;
+    }
+}
+
+@media (max-width: 768px) {
+    html {
+        font-size: 15px;
+    }
+
+    body {
+        padding-top: 130px;
+    }
+
+    .header h1 {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+
+    .nav a:link,
+    .nav a:visited {
+        font-size: 0.85rem;
+        padding: 0.35rem 0.55rem;
+    }
+
+    .home-section {
+        padding: 2.5rem 5% 0 5%;
+    }
+
+    .home-section > h2 {
+        font-size: 1.85rem;
+    }
+
+    .home-image {
+        height: 35vh;
+    }
+
+    .about-section {
+        margin: 0 -5.6%;
+        padding: 3rem 5%;
+    }
+
+    .Services,
+    .Our-Dentists,
+    .Book-Appointment,
+    .Contact-Us,
+    .call-to-action {
+        padding: 3rem 5%;
+    }
+
+    .Container,
+    .dentist-profile,
+    .contact-container {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .service,
+    .dentist,
+    .contact-info,
+    .contact-form {
+        flex-basis: 100%;
+        width: 100%;
+    }
+
+    .choosing {
+        padding: 1.5rem;
+    }
+
+    .appointment-form {
+        padding: 1.5rem;
+    }
+
+    .home-button,
+    .about-button,
+    button.appointment,
+    .appointment-form button.appointment,
+    .contact-btn {
+        width: 100%;
+        text-align: center;
+        align-self: stretch;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding-top: 150px;
+    }
+
+    .home-section > h2,
+    .about-section h2,
+    #OurDentalServices,
+    #dentisttitle,
+    #appointment-title,
+    #contact-title {
+        font-size: 1.55rem;
+    }
+
+    .home-image,
+    .about-image {
+        height: 220px;
+    }
+
+    .dentist img {
+        width: 120px;
+        height: 120px;
+    }
 }
