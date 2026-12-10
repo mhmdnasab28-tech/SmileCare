@@ -701,3 +701,306 @@ img {
 .about-section {
     margin: 0;
 }
+
+
+/* =========================
+   UPDATED HOME SECTION: Done by Tarek.
+   ========================= */
+
+.home-section {
+    padding: 3.5rem 8%;
+    background-color: var(--white);
+}
+
+.home-hero {
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.home-copy {
+    text-align: left;
+}
+
+.home-copy .home-tagline {
+    color: var(--secondary-color);
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 0.8rem;
+}
+
+.home-copy h2 {
+    font-size: 2.4rem;
+    color: var(--primary-dark);
+    margin-bottom: 1.2rem;
+}
+
+.home-copy p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.home-image {
+    width: 100%;
+    height: 360px;
+    margin: 0;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.home-section .home-button {
+    margin-bottom: 0;
+}
+
+.home-secondary {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+    padding: 0.75rem 1.5rem;
+    border-radius: 30px;
+    font-weight: 600;
+}
+
+.home-secondary:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+
+/* Interactive Service Explorer */
+
+.service-explorer {
+    max-width: 850px;
+    margin: 3rem auto 0;
+    padding: 2rem;
+    background-color: var(--accent-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    text-align: center;
+}
+
+.service-explorer h2 {
+    margin-bottom: 0.8rem;
+}
+
+.service-explorer label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+#home-service {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    padding: 0.8rem;
+    margin: 0 auto 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background-color: var(--white);
+    font-size: 1rem;
+}
+
+#service-button {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#service-button:hover {
+    background-color: var(--primary-dark);
+}
+
+#service-result {
+    margin: 1rem 0 0;
+    font-weight: 600;
+}
+
+
+
+/* =========================
+   UPDATED ABOUT US SECTION
+   ========================= */
+
+.about-section {
+    margin: 0;
+    padding: 3.5rem 8%;
+    background-color: var(--white);
+    border: none;
+}
+
+.about-section h2 {
+    margin-bottom: 0.8rem;
+}
+
+.about-intro {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.about-content {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.about-text {
+    width: 55%;
+    flex-basis: 55%;
+    flex-grow: 1;
+    min-width: 0;
+    padding: 2rem;
+    background-color: var(--accent-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.about-text h3:first-child {
+    margin-top: 0;
+}
+
+.about-text li {
+    margin-bottom: 0.6rem;
+}
+
+.about-image {
+    width: 40%;
+    flex-basis: auto;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 4px solid var(--accent-bg);
+    box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.about-button {
+    background-color: var(--primary-color);
+}
+
+.about-button:hover {
+    background-color: var(--primary-dark);
+}
+
+.values-title {
+    margin-top: 3rem;
+    text-align: center;
+}
+
+.about-values {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 1.5rem;
+    max-width: 1150px;
+    margin: 2rem auto 0;
+}
+
+.value-card {
+    flex-basis: 30%;
+    flex-grow: 1;
+    background-color: var(--accent-bg);
+    border: 1px solid var(--border-color);
+    border-top: 4px solid var(--primary-color);
+    border-radius: 10px;
+    padding: 1.5rem;
+    text-align: center;
+    box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+.value-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+    color: var(--primary-color);
+}
+
+.value-card p {
+    margin-bottom: 0;
+}
+
+.value-card:hover {
+    background-color: var(--light-bg);
+    border-color: var(--secondary-color);
+}
+
+
+
+
+
+
+/* HOME AND ABOUT RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .home-section,
+    .about-section {
+        padding: 2.5rem 5%;
+    }
+
+    .home-copy {
+        text-align: center;
+    }
+
+    .home-copy h2 {
+        font-size: 1.9rem;
+    }
+
+    .home-actions {
+        justify-content: center;
+    }
+
+    .home-secondary {
+        width: 100%;
+        text-align: center;
+    }
+
+    .home-image {
+        height: 260px;
+    }
+
+    .service-explorer {
+        padding: 1.5rem;
+    }
+
+    .about-content {
+        flex-direction: column;
+    }
+
+    .about-text,
+    .about-image {
+        width: 100%;
+        flex-basis: auto;
+    }
+
+    .about-text {
+        padding: 1.5rem;
+    }
+
+    .about-image {
+        height: 280px;
+    }
+
+    .about-values {
+        flex-direction: column;
+    }
+
+    .value-card {
+        width: 100%;
+    }
+}
