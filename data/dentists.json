@@ -1,0 +1,9 @@
+
+[
+  { "id": 1, "name": "Dr. John Smith", "specialty": "General Dentist",
+    "photo": "images/Dentist-Guy.jpeg", "bio": "Routine exams, cleaning, fillings." },
+  { "id": 2, "name": "Dr. Sarah Johnson", "specialty": "Cosmetic Dentist",
+    "photo": "images/Dentist-Girl.jpeg", "bio": "Cosmetic dentistry and whitening." },
+  { "id": 3, "name": "Dr. Michael Brown", "specialty": "Orthodontist",
+    "photo": "images/blonde-guy.jpeg", "bio": "Braces and orthodontic treatments." }
+]
