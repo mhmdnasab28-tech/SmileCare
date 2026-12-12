@@ -1097,12 +1097,6 @@ main, .hero {          /* use whichever wrapper your page content has */
   color: #0b4a5a;
   padding-left: 14px;   /* cancel the slide effect from the link rule */
 }
-
-/* 4. Even out the columns */
-.footer-container {
-  grid-template-columns: 1.3fr 1fr 1fr 1.2fr;
-  gap: 48px;
-}
 /* Appointments list (admin page) */
 #appointments-list {
   list-style: none;
